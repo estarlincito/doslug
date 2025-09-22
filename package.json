@@ -1,0 +1,65 @@
+{
+  "name": "doslug",
+  "type": "module",
+  "version": "0.0.3",
+  "description": "A lightweight utility for converting strings into URL-friendly slugs with CLI and API support",
+  "types": "./dist/index.d.ts",
+  "main": "./dist/index.js",
+  "bin": {
+    "doslug": "./dist/cli.js"
+  },
+  "scripts": {
+    "prepublishOnly": "pnpm clean && pnpm lint && pnpm check-types && pnpm build",
+    "release": "npm publish --access public",
+    "test": "vitest",
+    "check-types": "tsc --noEmit",
+    "lint": "ulint . --max-warnings 0",
+    "clean": "rm -rf dist",
+    "build": "pnpm vite build",
+    "dev": "pnpm vite build -w",
+    "start": "node dist/cli.js"
+  },
+  "keywords": [
+    "doslug",
+    "slug",
+    "lint",
+    "url",
+    "doslug",
+    "cli",
+    "typescript",
+    "url-friendly",
+    "eslint",
+    "react",
+    "next",
+    "node",
+    "javascript",
+    "typescript"
+  ],
+  "author": {
+    "name": "Estarlin R",
+    "email": "dev@estarlincito.com",
+    "url": "https://estarlincito.com"
+  },
+  "files": [
+    "LICENSE",
+    "README.md",
+    "dist"
+  ],
+  "license": "MIT",
+  "homepage": "https://github.com/estarlincito/doslug#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/estarlincito/doslug.git"
+  },
+  "bugs": {
+    "url": "https://github.com/estarlincito/doslug/issues"
+  },
+  "devDependencies": {
+    "@types/node": "^24.3.1",
+    "doglob": "^0.0.2",
+    "typescript": "^5.9.2",
+    "vite": "^7.1.4",
+    "ulint": "^0.0.4",
+    "vite-plugin-dts": "^4.5.4"
+  }
+}
